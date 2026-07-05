@@ -16,7 +16,7 @@ import { EmptyState } from '@/components/shared/EmptyState'
 import { Spinner } from '@/components/ui/spinner'
 import { generateJWT, decodeJWT } from '@/services/jwtTool'
 import type { JWTGenerateResponse, JWTDecodeResponse } from '@/types'
-import { extractErrorMessage, prettyJSON, formatDate } from '@/utils/format'
+import { prettyJSON, formatDate } from '@/utils/format'
 
 const DEFAULT_CLAIMS = `{
   "sub": "user_123",
@@ -148,7 +148,10 @@ export function JWTTool() {
         </div>
 
         {decodeMutation.isError && (
-          <ErrorState message={extractErrorMessage(decodeMutation.error)} />
+          <ErrorState
+            error={decodeMutation.error}
+            onRetry={handleDecode}
+          />
         )}
 
         <AnimatePresence>
@@ -301,7 +304,10 @@ export function JWTTool() {
         </div>
 
         {generateMutation.isError && (
-          <ErrorState message={extractErrorMessage(generateMutation.error)} />
+          <ErrorState
+            error={generateMutation.error}
+            onRetry={handleGenerate}
+          />
         )}
 
         <AnimatePresence>

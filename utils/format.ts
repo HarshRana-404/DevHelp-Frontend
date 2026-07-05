@@ -36,3 +36,12 @@ export function extractErrorMessage(err: unknown): string {
   if (typeof err === 'string') return err
   return 'An unexpected error occurred.'
 }
+
+/**
+ * Returns true when the error is a timeout or a no-response network failure —
+ * the kind that happens when a free-tier backend is spinning up from idle.
+ */
+export function isWakeUpError(err: unknown): boolean {
+  if (err instanceof Error) return err.message === '__WAKE_UP__'
+  return false
+}

@@ -14,7 +14,7 @@ import { EmptyState } from '@/components/shared/EmptyState'
 import { Spinner } from '@/components/ui/spinner'
 import { inspectHTTP } from '@/services/httpInspector'
 import type { HTTPInspectorResponse } from '@/types'
-import { prettyJSON, extractErrorMessage } from '@/utils/format'
+import { prettyJSON } from '@/utils/format'
 
 const RAW_HTTP_EXAMPLE = `GET /ping?foo=bar&baz=qux HTTP/1.1
 Host: example.com
@@ -151,7 +151,10 @@ export function HTTPInspectorTool() {
 
       {/* Error */}
       {mutation.isError && (
-        <ErrorState message={extractErrorMessage(mutation.error)} />
+        <ErrorState
+          error={mutation.error}
+          onRetry={handleSubmit}
+        />
       )}
 
       {/* Results */}

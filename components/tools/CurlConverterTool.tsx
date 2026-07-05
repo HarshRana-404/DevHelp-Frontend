@@ -19,7 +19,6 @@ import { EmptyState } from '@/components/shared/EmptyState'
 import { Spinner } from '@/components/ui/spinner'
 import { convertCurl } from '@/services/curlConverter'
 import type { CurlConverterResponse } from '@/types'
-import { extractErrorMessage } from '@/utils/format'
 import { CURL_LANGUAGES } from '@/lib/constants'
 
 const EXAMPLE = `curl -X POST https://api.example.com/users \\
@@ -125,7 +124,10 @@ export function CurlConverterTool() {
 
       {/* Error */}
       {mutation.isError && (
-        <ErrorState message={extractErrorMessage(mutation.error)} />
+        <ErrorState
+          error={mutation.error}
+          onRetry={handleConvert}
+        />
       )}
 
       {/* Result */}

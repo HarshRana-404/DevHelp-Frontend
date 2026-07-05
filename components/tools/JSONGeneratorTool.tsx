@@ -120,7 +120,10 @@ export function JSONGeneratorTool() {
 
       {/* Error */}
       {mutation.isError && (
-        <ErrorState message={extractErrorMessage(mutation.error)} />
+        <ErrorState
+          error={mutation.error}
+          onRetry={handleGenerate}
+        />
       )}
 
       {/* Results */}
