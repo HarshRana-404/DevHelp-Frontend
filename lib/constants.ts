@@ -4,7 +4,7 @@ export const SITE_NAME = 'DevHelp'
 export const SITE_DESCRIPTION =
   'A premium developer toolkit. Inspect HTTP, convert cURL, decode JWT, and generate types — all in your browser.'
 export const SITE_URL = 'https://devhelp.dev'
-export const GITHUB_URL = 'https://github.com/your-org/devhelp'
+export const GITHUB_URL = 'https://github.com/HarshRana-404/DevHelp-Backend'
 
 export const TOOLS: Tool[] = [
   {
