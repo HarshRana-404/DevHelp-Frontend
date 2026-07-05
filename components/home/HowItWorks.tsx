@@ -15,7 +15,7 @@ export function HowItWorks() {
         <SectionHeader
           id="how-heading"
           eyebrow="How it works"
-          title="Three steps to done"
+          title="Just three simple steps"
           description="DevHelp is designed to get out of your way and let you ship."
         />
 

@@ -75,7 +75,7 @@ export const HOW_IT_WORKS = [
     step: '03',
     title: 'Copy and ship',
     description:
-      'Copy the result, download it, or share a link. Zero account required, zero friction.',
+      'Copy the result, and you are good to go!',
   },
 ]
 
@@ -90,7 +90,7 @@ export const FAQ = [
   },
   {
     q: 'Can I self-host?',
-    a: 'Absolutely. The backend is a single Go binary and the frontend is a standard Next.js app. See the README.',
+    a: 'Absolutely. The backend is a single Go binary and the frontend is a standard Next.js app. See the README at GitHub repos.',
   },
   {
     q: 'Which JWT algorithms are supported?',

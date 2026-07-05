@@ -18,7 +18,7 @@ export function ToolCards() {
   return (
     <section
       id="tools"
-      className="px-4 py-20"
+      className="px-4 py-8"
       aria-labelledby="tools-heading"
     >
       <div className="mx-auto max-w-7xl">

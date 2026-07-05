@@ -61,15 +61,15 @@ export function Hero() {
         </div>
 
         {/* Stats row */}
-        <div className="flex flex-wrap items-center justify-center gap-6 pt-4">
+        <div className="flex flex-wrap items-center justify-center gap-16 pt-8">
           {[
             { label: 'Tools', value: '4' },
             { label: 'Languages', value: '9' },
-            { label: 'Sign-ups required', value: '0' },
+            { label: 'Sign-ups', value: '0' },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
-              <p className="text-2xl font-bold text-foreground">{stat.value}</p>
-              <p className="text-xs text-muted-foreground">{stat.label}</p>
+              <p className="text-4xl font-bold text-foreground">{stat.value}</p>
+              <p className="text-xl text-muted-foreground">{stat.label}</p>
             </div>
           ))}
         </div>
